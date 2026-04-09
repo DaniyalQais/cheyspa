@@ -1,0 +1,11 @@
+{
+  "name": "massage-business",
+  "private": true,
+  "description": "Wrapper: run scripts from repo root; app is in massage-business-main/.",
+  "scripts": {
+    "install:app": "npm install --prefix ./massage-business-main",
+    "dev": "npm run dev --prefix ./massage-business-main",
+    "build": "npm run build --prefix ./massage-business-main",
+    "preview": "npm run preview --prefix ./massage-business-main"
+  }
+}
