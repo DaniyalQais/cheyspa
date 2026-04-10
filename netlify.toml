@@ -1,0 +1,11 @@
+# App lives in massage-business-main; Vite outputs to dist/
+[build]
+  base = "massage-business-main"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+# Single-page app: serve index.html for all paths so React Router can handle them
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
