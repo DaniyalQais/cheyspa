@@ -1,5 +1,5 @@
-/** International digits only, no + (used in https://wa.me/<number>). Form submits only — 03424834128 → 92 342 4834128 */
-export const WHATSAPP_PHONE_E164 = '923424834128'
+/** International digits only, no + (used in https://wa.me/<number>). Form submits only — +1 (585) 967-1964 → 15859671964 */
+export const WHATSAPP_PHONE_E164 = '15859671964'
 
 export function openWhatsAppWithText(text) {
     const url = `https://wa.me/${WHATSAPP_PHONE_E164}?text=${encodeURIComponent(text)}`
