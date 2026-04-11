@@ -14,7 +14,7 @@ const ContactForm = () => {
         const message = form.message.value.trim()
 
         const lines = [
-            `Hello Chey Massage & Spa,`,
+            `Hello Massage Business,`,
             ``,
             `Contact form message`,
             ``,

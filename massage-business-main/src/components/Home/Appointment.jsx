@@ -15,7 +15,7 @@ const Appointment = () => {
             massageSelect?.options[massageSelect.selectedIndex]?.text?.trim() || '—'
 
         const lines = [
-            `Hello Chey Massage & Spa,`,
+            `Hello Massage Business,`,
             ``,
             `I'd like to book an appointment.`,
             ``,

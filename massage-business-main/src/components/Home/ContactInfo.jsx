@@ -12,7 +12,7 @@ const ContactInfo = () => {
                                     <i className="fas fa-map-marker-alt fa-2x text-primary me-4"></i>
                                     <div>
                                         <h4>Address</h4>
-                                        <p className="mb-0">300 Harrison Ave, Boston, MA 02118</p>
+                                        <p className="mb-0">New York</p>
                                     </div>
                                 </div>
                             </div>
@@ -21,7 +21,7 @@ const ContactInfo = () => {
                                     <i className="fa fa-phone-alt fa-2x text-primary me-4"></i>
                                     <div>
                                         <h4>Telephone</h4>
-                                        <p className="mb-0"><a href="tel:+15859671964" className="text-body text-decoration-none">+1 (585) 967-1964</a></p>
+                                        <p className="mb-0"><a href="tel:+15551234567" className="text-body text-decoration-none">+1 (555) 123-4567</a></p>
                                     </div>
                                 </div>
                             </div>
@@ -32,7 +32,7 @@ const ContactInfo = () => {
                             <iframe
                                 className="w-100"
                                 style={{ height: '450px', marginBottom: '-6px' }}
-                                src="https://www.google.com/maps?q=300+Harrison+Ave,+Boston,+MA+02118&output=embed&z=16"
+                                src="https://www.google.com/maps?q=New+York&output=embed&z=16"
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
                                 title="Google Map"

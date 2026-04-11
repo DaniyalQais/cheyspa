@@ -22,7 +22,7 @@ const Gallery = () => {
             <div className="container py-5">
                 <div className="text-center mx-auto mb-5" style={{ maxWidth: '800px' }}>
                     <p className="fs-4 text-uppercase text-primary">Gallery</p>
-                    <h1 className="display-4 mb-4">Inside Chey Massage &amp; Spa</h1>
+                    <h1 className="display-4 mb-4">Inside Massage Business</h1>
                 </div>
                 <div className="tab-class">
                     <div className="tab-content">
@@ -43,7 +43,7 @@ const Gallery = () => {
                                                 style={{ width: '100%', height: '220px', objectFit: 'cover' }}
                                             />
                                             <div className="gallery-overlay p-4">
-                                                <h4 className="text-secondary">Chey Massage &amp; Spa</h4>
+                                                <h4 className="text-secondary">Massage Business</h4>
                                             </div>
                                             <div className="search-icon">
                                                 <a href={item.src} data-lightbox="gallery" className="my-auto">

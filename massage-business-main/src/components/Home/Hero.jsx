@@ -81,7 +81,7 @@ const Hero = () => {
                                 <div className="p-3 hero-caption-inner" style={{ maxWidth: '920px' }}>
                                     <p className="hero-welcome-eyebrow mb-0">Welcome to</p>
                                     <h1 className="hero-welcome-title mb-0">
-                                        Chey Massage <span className="hero-welcome-accent">&amp;</span> Spa
+                                        Massage Business
                                     </h1>
                                     <p className="hero-tagline mx-md-5 fs-5 px-md-4 mb-5 mt-4">{tagline}</p>
                                     <div className="d-flex align-items-center justify-content-center flex-wrap gap-2">

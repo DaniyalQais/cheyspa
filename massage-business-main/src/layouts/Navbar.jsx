@@ -19,17 +19,17 @@ const Navbar = () => {
                     <div className="site-topbar-inner d-flex flex-wrap align-items-center justify-content-between gap-3 py-2">
                         <div className="d-flex flex-wrap gap-4">
                             <a
-                                href="https://www.google.com/maps/search/?api=1&query=300+Harrison+Ave,+Boston,+MA+02118"
+                                href="https://www.google.com/maps/search/?api=1&query=New+York"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="site-topbar-link"
                             >
                                 <i className="fas fa-map-marker-alt site-topbar-icon me-2" aria-hidden="true" />
-                                <span>300 Harrison Ave, Boston</span>
+                                <span>New York</span>
                             </a>
-                            <a href="tel:+15859671964" className="site-topbar-link">
+                            <a href="tel:+15551234567" className="site-topbar-link">
                                 <i className="fas fa-phone-alt site-topbar-icon me-2" aria-hidden="true" />
-                                <span>+1 (585) 967-1964</span>
+                                <span>+1 (555) 123-4567</span>
                             </a>
                         </div>
                         <p className="site-topbar-tag mb-0 d-none d-xl-block">Therapeutic massage &amp; relaxation</p>
@@ -42,13 +42,8 @@ const Navbar = () => {
                     <nav className="navbar navbar-light navbar-expand-xl site-navbar py-2 py-xl-3" aria-label="Main">
                         <Link to="/" className="navbar-brand site-brand me-0 me-xl-4">
                             <span className="site-brand-inner">
-                                <span className="site-brand-highlight">Chey</span>
-                                <span className="site-brand-rest">
-                                    Massage{' '}
-                                    <span className="site-brand-amp">&amp;</span>
-                                    {' '}
-                                    Spa
-                                </span>
+                                <span className="site-brand-highlight">Massage</span>
+                                <span className="site-brand-rest">Business</span>
                             </span>
                         </Link>
 
